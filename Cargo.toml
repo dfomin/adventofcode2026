@@ -1,0 +1,12 @@
+[package]
+name = "adventofcode2026"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+criterion = "0.8.2"
+pastey = "0.2.3"
+
+[[bench]]
+name = "performance"
+harness = false
