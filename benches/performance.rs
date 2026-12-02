@@ -34,6 +34,6 @@ macro_rules! bench_days {
     };
 }
 
-bench_days!(1);
+bench_days!(1, 2);
 
 criterion_main!(benches);
