@@ -26,4 +26,17 @@ fn main() {
         day,
         adventofcode2026::day2::Day2::parse(&input).part2()
     );
+
+    day = 3;
+    let input = adventofcode2026::read_input(day);
+    println!(
+        "Day {} part 1: {}",
+        day,
+        adventofcode2026::day3::Day3::parse(&input).part1()
+    );
+    println!(
+        "Day {} part 2: {}",
+        day,
+        adventofcode2026::day3::Day3::parse(&input).part2()
+    );
 }

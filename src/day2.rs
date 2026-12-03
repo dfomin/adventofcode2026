@@ -74,7 +74,7 @@ mod tests {
     const INPUT8: &str = "roygbvroygbvroygbv";
 
     #[test]
-    fn test_day1_part1() {
+    fn test_day2_part1() {
         assert_eq!(Day2::parse(INPUT1).part1(), 16);
         assert_eq!(Day2::parse(INPUT2).part1(), 11);
         assert_eq!(Day2::parse(INPUT3).part1(), 30);
@@ -82,7 +82,7 @@ mod tests {
     }
 
     #[test]
-    fn test_day1_part2() {
+    fn test_day2_part2() {
         assert_eq!(Day2::parse(INPUT5).part2(), 32);
         assert_eq!(Day2::parse(INPUT6).part2(), 33);
         assert_eq!(Day2::parse(INPUT7).part2(), 55);
