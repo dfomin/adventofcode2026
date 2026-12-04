@@ -56,11 +56,8 @@ impl Day for Day3 {
                 if self.field[i as usize][j as usize] == b'.' {
                     continue;
                 }
-                for x in -w..w {
-                    for y in -h..h {
-                        if x == 0 && y == 0 {
-                            continue;
-                        }
+                for x in 0..w {
+                    for y in 1..h {
                         if self.check(j + x, i + y, w, h)
                             && self.check(j - y, i + x, w, h)
                             && self.check(j + x - y, i + x + y, w, h)
@@ -71,7 +68,7 @@ impl Day for Day3 {
                 }
             }
         }
-        result / 4
+        result
     }
 }
 
@@ -240,9 +237,9 @@ mod tests {
 
     #[test]
     fn test_day3_part2() {
-        // assert_eq!(Day3::parse(INPUT11).part2(), 1);
-        // assert_eq!(Day3::parse(INPUT12).part2(), 1);
-        // assert_eq!(Day3::parse(INPUT13).part2(), 1);
+        assert_eq!(Day3::parse(INPUT11).part2(), 1);
+        assert_eq!(Day3::parse(INPUT12).part2(), 1);
+        assert_eq!(Day3::parse(INPUT13).part2(), 1);
         assert_eq!(Day3::parse(INPUT14).part2(), 6);
         assert_eq!(Day3::parse(INPUT15).part2(), 6);
         assert_eq!(Day3::parse(INPUT16).part2(), 5);

@@ -4,6 +4,7 @@ pub mod day;
 pub mod day1;
 pub mod day2;
 pub mod day3;
+pub mod day4;
 
 pub fn read_input(day: i32) -> String {
     fs::read_to_string(format!("inputs/day{}.txt", day)).unwrap()
