@@ -52,4 +52,17 @@ fn main() {
         day,
         adventofcode2026::day4::Day4::parse(&input).part2()
     );
+
+    day = 5;
+    let input = adventofcode2026::read_input(day);
+    println!(
+        "Day {} part 1: {}",
+        day,
+        adventofcode2026::day5::Day5::parse(&input).part1()
+    );
+    println!(
+        "Day {} part 2: {}",
+        day,
+        adventofcode2026::day5::Day5::parse(&input).part2()
+    );
 }
