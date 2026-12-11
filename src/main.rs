@@ -48,4 +48,22 @@ fn main() {
     let solver = adventofcode2026::day8::Day8::parse(&input);
     println!("Day {} part 1: {}", day, solver.part1());
     println!("Day {} part 2: {}", day, solver.part2());
+
+    day = 9;
+    let input = adventofcode2026::read_input(day);
+    let solver = adventofcode2026::day9::Day9::parse(&input);
+    println!("Day {} part 1: {}", day, solver.part1());
+    println!("Day {} part 2: {}", day, solver.part2());
+
+    // day = 10;
+    // let input = adventofcode2026::read_input(day);
+    // let solver = adventofcode2026::day10::Day10::parse(&input);
+    // println!("Day {} part 1: {}", day, solver.part1());
+    // println!("Day {} part 2: {}", day, solver.part2());
+
+    day = 11;
+    let input = adventofcode2026::read_input(day);
+    let solver = adventofcode2026::day11::Day11::parse(&input);
+    println!("Day {} part 1: {}", day, solver.part1());
+    println!("Day {} part 2: {}", day, solver.part2());
 }
