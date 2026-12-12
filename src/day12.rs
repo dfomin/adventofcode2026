@@ -10,22 +10,6 @@ struct Room {
     dists: Vec<Vec<i64>>,
 }
 
-impl Room {
-    fn is_blocked(&self) -> bool {
-        self.dists.iter().all(|row| row == &vec![-1, -1, -1, -1])
-    }
-
-    fn remove(&mut self, chars: &HashSet<u8>) {
-        for i in 0..self.recursive.len() {
-            for j in 0..self.recursive[i].len() {
-                if chars.contains(&self.recursive[i][j]) {
-                    self.recursive[i][j] = b'#';
-                }
-            }
-        }
-    }
-}
-
 impl From<&str> for Room {
     fn from(value: &str) -> Self {
         let parts = value.split("\n\n").collect::<Vec<_>>();
