@@ -199,15 +199,6 @@ mod tests {
         #########################
     ";
 
-    const INPUT1: &str = "
-        ###########
-        #@#.#@#...#
-        #.#.#.###.#
-        #.###.#.#.#
-        #..S#....S#
-        ###########
-    ";
-
     #[test]
     fn test_day10_part1() {
         assert_eq!(Day10::parse(INPUT).part1(), 48384);
@@ -215,7 +206,6 @@ mod tests {
 
     #[test]
     fn test_day10_part2() {
-        // assert_eq!(Day10::parse(INPUT1).part2(), 7);
         assert_eq!(Day10::parse(INPUT).part2(), 21 * 16 * 34);
     }
 }
